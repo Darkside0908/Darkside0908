@@ -16,7 +16,7 @@
   </p>
 
   <p align="center">
-    <a href="https://github.com/Darkside0908"><img src="https://img.shields.io/badge/Portfolio-Live%20Showcase-7c3aed?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://darkside0908.github.io"><img src="https://img.shields.io/badge/Portfolio-Live%20Showcase-0f766e?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
     <a href="https://linkedin.com/in/mghani0908"><img src="https://img.shields.io/badge/LinkedIn-Connect-4338ca?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:mghani0908@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-2563eb?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://github.com/Darkside0908"><img src="https://img.shields.io/badge/GitHub-Follow-1e1b4b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
